@@ -17,12 +17,12 @@
       highlights:['Atomic stock updates inside a transaction, so two tills can never sell the same last item','Offline till: catalogue cached in IndexedDB, sales queued with a client transaction ID so replays never duplicate','Exchange rule engine: returns become credit; the customer pays only if the new items cost more'],
       stack:['C#','ASP.NET Core MVC · .NET 9','EF Core 9','SQL Server','IndexedDB offline','QuestPDF'],
       shots:[
-        { src:'01-multi-store-dashboard.png', cap:'Live dashboard: takings and profit across four stores' },
-        { src:'02-pos-checkout.png', cap:'Cashier till with cart, discounts and four ways to pay' },
-        { src:'04-laybuy-details.png', cap:'Lay-buy: deposit, top-ups and balance still owed' },
-        { src:'03-store-transfers.png', cap:'Every stock move between stores, by cashier' },
-        { src:'05-exchange-details.png', cap:'Exchange: returned item credited, difference paid' },
-        { src:'06-cashier-statements.png', cap:'Monthly cashier statements, ranking and PDF export' }] },
+        { src:'01-multi-store-dashboard.webp', cap:'Live dashboard: takings and profit across four stores' },
+        { src:'02-pos-checkout.webp', cap:'Cashier till with cart, discounts and four ways to pay' },
+        { src:'04-laybuy-details.webp', cap:'Lay-buy: deposit, top-ups and balance still owed' },
+        { src:'03-store-transfers.webp', cap:'Every stock move between stores, by cashier' },
+        { src:'05-exchange-details.webp', cap:'Exchange: returned item credited, difference paid' },
+        { src:'06-cashier-statements.webp', cap:'Monthly cashier statements, ranking and PDF export' }] },
     { id:'monaco-shop', client:'Monaco Luxe', title:'Online fashion store', sector:'Fashion e-commerce', year:'2026', device:'laptop', real:true, live:'https://monacoluxe.co.za',
       oneLiner:'A live online store with card payments, courier delivery and its own admin panel.',
       problem:'Monaco Luxe needed its own online store, with card payments, courier and in-store collection, and stock that only goes down once a payment is confirmed.',
@@ -33,12 +33,12 @@
       capNote:'Live site · real catalogue',
       note:'Screenshots from the live store and from David’s own test checkout. Personal details in the checkout were replaced with demo values.',
       shots:[
-        { src:'07-home-women.png', cap:'Home page with department switch and product stories' },
-        { src:'09-search-suggestions.png', cap:'Instant search suggestions as you type' },
-        { src:'08-shop-filters.png', cap:'Shop page with category tabs and availability filter' },
-        { src:'03-product.png', cap:'Product page: sizes, size guide, delivery estimate, WhatsApp help' },
-        { src:'06-checkout.png', cap:'Checkout: courier or collection, totals from the server' },
-        { src:'11-delivery.png', cap:'Delivery page: couriers, free-delivery threshold, arrival dates' }] },
+        { src:'07-home-women.webp', cap:'Home page with department switch and product stories' },
+        { src:'09-search-suggestions.webp', cap:'Instant search suggestions as you type' },
+        { src:'08-shop-filters.webp', cap:'Shop page with category tabs and availability filter' },
+        { src:'03-product.webp', cap:'Product page: sizes, size guide, delivery estimate, WhatsApp help' },
+        { src:'06-checkout.webp', cap:'Checkout: courier or collection, totals from the server' },
+        { src:'11-delivery.webp', cap:'Delivery page: couriers, free-delivery threshold, arrival dates' }] },
   ];
   window.WORK.forEach(w => {
     w.icon = ICON[w.id];
