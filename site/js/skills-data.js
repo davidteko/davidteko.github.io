@@ -28,7 +28,7 @@
     { k:'Firebase', g:'Mobile', s:'Fb', u:['team'], n:'Backend for the team’s Flutter app', icon:B + 'firebase.svg' },
     { k:'Automated testing', g:'Quality', s:'Te', u:['trip'], n:'225 tests, incl. money-rule parity checks' },
     { k:'Security hardening', g:'Quality', s:'Se', u:['shop'], n:'Security headers, RLS audit, timing-safe checks' },
-    { k:'AI APIs', g:'Quality', s:'Ai', u:[], n:'OpenAI and Gemini: AI doctor app, 2nd place at the Richfield national hackathon 2024', icon:B + 'openai.svg' },
+    { k:'AI APIs', g:'Quality', s:'Ai', u:[], n:'OpenAI and Gemini in an AI doctor app, 2nd place at the Richfield national hackathon 2024', icon:B + 'openai.svg' },
   ];
   window.ALSO = ['Python', 'MySQL', 'Node.js', 'Git', 'Agile teams'];
   window.GROUPS = { Backend:'#185FA5', Data:'#0E9F6E', Web:'#C2185B', Mobile:'#B5532A', Quality:'#3A3A3C' };

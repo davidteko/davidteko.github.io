@@ -12,7 +12,7 @@
     ],
     tz:'Africa/Lome',
   };
-  // opens the visitor's own mail app with the message filled in — no form backend needed
+  // opens the visitor's own mail app with the message filled in, no form backend needed
   window.mailto = (subject, body) => `mailto:${CONTACT.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   window.icon = (src, size = 20, color = 'currentColor') => `<i class="ico" style="display:inline-block;flex:none;width:${size}px;height:${size}px;background:${color};-webkit-mask:url(${src}) center/contain no-repeat;mask:url(${src}) center/contain no-repeat"></i>`;
   window.lomeTime = () => new Date().toLocaleTimeString('en-GB', { timeZone:'Africa/Lome', hour:'2-digit', minute:'2-digit' });

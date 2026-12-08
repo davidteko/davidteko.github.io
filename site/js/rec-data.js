@@ -2,7 +2,7 @@
 (function () {
   const I = 'assets/icons/ui/';
   window.REC = [
-    { id:'hack', kind:'Award', icon:I + 'trophy.svg', color:'#B08D3E', big:'2nd', title:'National hackathon', sub:'Richfield Institute of Technology · second place with an AI doctor app', year:'2024', org:'Richfield Institute of Technology',
+    { id:'hack', kind:'Award', icon:I + 'trophy.svg', color:'#B08D3E', big:'2nd', title:'National hackathon', sub:'Richfield Institute of Technology · AI doctor app', year:'2024', org:'Richfield Institute of Technology',
       text:'Second place at the Richfield Institute of Technology Annual National Hackathon 2024 with an AI doctor app: people describe their symptoms and it suggests home remedies.',
       check:{ label:'Details on request', href:'' }, ring:'2ND PLACE · NATIONAL HACKATHON · AI DOCTOR · ' },
     { id:'letter', kind:'Recommendation', icon:I + 'quotes.svg', color:'#185FA5', big:'“', title:'Roscoe Kerby', sub:'Founder, Roscode Tech', year:'2025', org:'Roscode Tech',

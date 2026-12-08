@@ -1,4 +1,4 @@
-// About — built only from facts David has confirmed. Anything personal not yet on record (languages, what drew him to software) is left out.
+// About: built only from facts David has confirmed. Anything personal not yet on record (languages, what drew him to software) is left out.
 (function () {
   window.ABOUT = {
     name:'David Teko-Agbo', base:'Lomé, Togo', tz:'Africa/Lome',
@@ -22,7 +22,7 @@
       ['Why did you build StockTrip?', 'Owners send buyers abroad to buy stock and hear nothing until the buyer is back, and buyers rarely remember every cost. StockTrip shows the owner every purchase and every cost as it happens.'],
       ['What do clients get?', 'One developer who owns the whole thing: database, backend, web and app. Monaco Luxe runs its four boutiques and its online store on systems I built.'],
       ['Can you work in a team?', 'Yes. I built features for LiftT in an Agile team at Roscode Tech, and I led a team of four on my final-year project.'],
-      ['What are you doing now?', 'Building StockTrip (Android first, then iOS) alongside client work.'],
+      ['What are you doing now?', 'Building StockTrip alongside client work. Android comes first.'],
     ],
   };
 })();

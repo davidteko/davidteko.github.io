@@ -1,9 +1,9 @@
-// Experience entries. Company work (C21, Core Gym, Roscode, Darjyo) is text only — no screens, as agreed.
+// Experience entries. Company work (C21, Core Gym, Roscode, Darjyo) is text only, no screens, as agreed.
 // s/e = start/end as fractional years (for drawing); when = label shown.
 (function () {
   window.EXP = [
     { id:'tekodium', org:'Tekodium', role:'Founder', type:'Founder', when:'Oct – Dec 2026', s:2026.75, e:2026.95, now:true,
-      line:'Built StockTrip end to end: an app that shows owners every purchase on a buying trip as it happens.',
+      line:'Built StockTrip, an app that shows owners every purchase on a buying trip as it happens.',
       pts:['Used by Monaco Luxe on a real buying trip to Türkiye','Offline-first, 225 automated tests','Android first; iOS after Android proves it'],
       tags:['React Native','Supabase','PowerSync'], color:'#B5532A', link:'#apps' },
     { id:'shop', org:'Monaco Luxe', role:'Contract developer · online store', type:'Client', when:'Oct – Dec 2026', s:2026.75, e:2026.95,
@@ -12,7 +12,7 @@
       tags:['Next.js','Supabase','iKhokha'], color:'#C2185B', link:'#work' },
     { id:'pos', org:'Monaco Luxe', role:'Contract developer · POS', type:'Client', when:'Dec 2025 – Jul 2026 · updates ongoing', s:2025.92, e:2026.55, tail:2026.95,
       line:'Built one till and stock system for four fashion boutiques.',
-      pts:['Lay-buys, exchanges and items on approval','Stock transfers between stores, offline till','16 controllers · 55 screens · 24 tables'],
+      pts:['Lay-buys, exchanges and items on approval','Stock transfers between stores, offline till','Live since July 2026, with ongoing updates'],
       tags:['C#','ASP.NET Core','SQL Server'], color:'#B08D3E', link:'#work' },
     { id:'c21', org:'C21 Century', role:'Sole developer', type:'Client', when:'Jun – Jul 2026', s:2026.42, e:2026.58,
       line:'Built a system that organises financial records for tax reporting.',

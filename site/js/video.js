@@ -7,13 +7,14 @@
   const CH = [
     [0.5, 'Trip at a glance', 'Spend so far against the budget'],
     [11.5, 'Purchases', 'Paid and still owed, per supplier'],
-    [17.5, 'Inside a purchase', 'Colour × size lines and payments'],
+    [17.5, 'Inside a purchase', 'Colour and size lines, and payments'],
     [27.5, 'Trip budget', 'Products vs expenses, day by day'],
     [37, 'Owner reports', 'Payment status and what is owed'],
     [46.5, 'Paying a supplier', 'Settle the oldest balances first'],
   ];
   const css = `
   .wt { position:fixed; inset:0; z-index:80; background:#0E0D0C; color:#fff; display:grid; grid-template-columns:minmax(0,1fr) minmax(300px,420px); align-items:center; gap:clamp(24px,5vw,80px); padding:clamp(20px,4vw,64px) clamp(20px,6vw,110px); opacity:0; pointer-events:none; transition:opacity .35s; overflow:auto; }
+  .wt::before { content:""; position:absolute; inset:0; background:radial-gradient(50% 60% at 30% 50%, rgba(181,83,42,.35), transparent 70%); pointer-events:none; }
   .wt.open { opacity:1; pointer-events:auto; }
   .wt .ph { position:relative; justify-self:end; height:min(84vh,860px); aspect-ratio:414/915; transform:translateY(24px) scale(.97); transition:transform .6s cubic-bezier(.2,.8,.2,1); }
   .wt.open .ph { transform:none; }
@@ -47,14 +48,14 @@
   const fmt = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
   const wt = document.createElement('div');
   wt.className = 'wt'; wt.setAttribute('role', 'dialog'); wt.setAttribute('aria-modal', 'true'); wt.setAttribute('aria-label', 'StockTrip walkthrough');
-  wt.innerHTML = `<button class="x" aria-label="Close walkthrough"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9"/></svg></button>
-    <div class="ph">${Device.html(`<video src="${V}" poster="${P}" muted playsinline preload="metadata"></video>`)}<span class="big"><svg viewBox="0 0 16 16" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M4.5 2.6v10.8L13 8z"/></svg></span></div>
+  wt.innerHTML = `<button class="x" aria-label="Close walkthrough"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9"/></svg></button>
+    <div class="ph">${Device.html(`<video src="${V}" poster="${P}" muted playsinline preload="metadata"></video>`)}<span class="big"><svg viewBox="0 0 16 16" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M4.5 2.5v11l9-5.5z"/></svg></span></div>
     <div class="pn">
       <div class="pid"><span class="appico"><i></i></span><div><b>StockTrip</b><span>by Tekodium</span></div></div>
       <h3>The owner's view<br>of a buying trip.</h3>
       <div class="sub">56-second walkthrough · real app, demo data · no sound</div>
       <ol>${CH.map((c, i) => `<li data-i="${i}"><button><span class="t">${fmt(c[0])}</span><b>${c[1]}</b><small>${c[2]}</small><span class="fill"></span></button></li>`).join('')}</ol>
-      <div class="bar"><button class="pp" aria-label="Play"><svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M4.5 2.6v10.8L13 8z"/></svg></button><div class="track" aria-label="Seek"><i></i></div><span class="clock">0:00 / 0:56</span></div>
+      <div class="bar"><button class="pp" aria-label="Play"><svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M4.5 2.5v11l9-5.5z"/></svg></button><div class="track" aria-label="Seek"><i></i></div><span class="clock">0:00 / 0:56</span></div>
       <p class="fine">Recorded from the production web build at phone size. Esc to close · Space to pause.</p>
     </div>`;
   document.body.appendChild(wt);
@@ -66,7 +67,7 @@
     LI.forEach((li, i) => { const a = CH[i][0], b = CH[i + 1] ? CH[i + 1][0] : d; const on = t >= a && t < b;
       li.classList.toggle('on', on); li.querySelector('.fill').style.width = on ? ((t - a) / (b - a) * 100) + '%' : '0'; });
   };
-  const setPlaying = p => { wt.classList.toggle('playing', p); pp.innerHTML = p ? '<svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><rect x="3.5" y="2.5" width="3" height="11" rx="1"/><rect x="9.5" y="2.5" width="3" height="11" rx="1"/></svg>' : '<svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M4.5 2.6v10.8L13 8z"/></svg>'; pp.setAttribute('aria-label', p ? 'Pause' : 'Play'); };
+  const setPlaying = p => { wt.classList.toggle('playing', p); pp.innerHTML = p ? '<svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M4 2.5h3v11H4zM9 2.5h3v11H9z"/></svg>' : '<svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M4.5 2.5v11l9-5.5z"/></svg>'; pp.setAttribute('aria-label', p ? 'Pause' : 'Play'); };
   const toggle = () => vid.paused ? vid.play() : vid.pause();
   // the status bar follows the colour at the top of the app, as on a real phone
   const sbar = wt.querySelector('.sbar'), cv = document.createElement('canvas'); cv.width = cv.height = 1; const cx = cv.getContext('2d', { willReadFrequently:true });
