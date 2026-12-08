@@ -1,0 +1,42 @@
+// Experience entries. Company work (C21, Core Gym, Roscode, Darjyo) is text only, no screens, as agreed.
+// s/e = start/end as fractional years (for drawing); when = label shown.
+(function () {
+  window.EXP = [
+    { id:'tekodium', org:'Tekodium', role:'Fondateur', type:'Fondateur', when:'oct. – déc. 2026', s:2026.75, e:2026.95, now:true,
+      line:'J’ai créé StockTrip, une application qui montre aux propriétaires chaque achat d’un voyage d’achat en temps réel.',
+      pts:['Utilisée par Monaco Luxe lors d’un vrai voyage d’achat en Turquie','Conçue hors ligne d’abord, 225 tests automatisés','Android d’abord ; iOS une fois Android validé'],
+      tags:['React Native','Supabase','PowerSync'], color:'#B5532A', link:'#apps' },
+    { id:'shop', org:'Monaco Luxe', role:'Développeur sous contrat · boutique en ligne', type:'Client', when:'oct. – déc. 2026', s:2026.75, e:2026.95,
+      line:'J’ai créé et lancé la boutique en ligne de la marque, en service depuis novembre 2026.',
+      pts:['Paiement par carte, livraison par coursier et retrait en boutique','Espace d’administration pour les produits, tailles, stocks et commandes','Règles de prix et de stock appliquées dans la base de données'],
+      tags:['Next.js','Supabase','iKhokha'], color:'#C2185B', link:'#work' },
+    { id:'pos', org:'Monaco Luxe', role:'Développeur sous contrat · caisse', type:'Client', when:'déc. 2025 – juil. 2026 · mises à jour en cours', s:2025.92, e:2026.55, tail:2026.95,
+      line:'J’ai créé un système unique de caisse et de stocks pour quatre boutiques de mode.',
+      pts:['Mises de côté, échanges et articles à l’essai','Transferts de stock entre boutiques, caisse hors ligne','En service depuis juillet 2026, avec des mises à jour continues'],
+      tags:['C#','ASP.NET Core','SQL Server'], color:'#B08D3E', link:'#work' },
+    { id:'c21', org:'C21 Century', role:'Seul développeur', type:'Client', when:'juin – juil. 2026', s:2026.42, e:2026.58,
+      line:'J’ai créé un système qui organise les données financières pour les déclarations fiscales.',
+      pts:['Règles séparant dépenses, retraits et frais bancaires','Conception d’un import de relevés bancaires en CSV','Classement par IA et contrôles de TVA prévus'],
+      tags:['C#','ASP.NET','SQL'], color:'#185FA5' },
+    { id:'coregym', org:'Core Gym SA', role:'Seul développeur', type:'Client', when:'avr. – mai 2026', s:2026.25, e:2026.42,
+      line:'J’ai créé un système qui relie chaque membre à tout son historique de paiements.',
+      pts:['Le personnel peut consulter les paiements passés de chaque membre','Pensé autour du fonctionnement quotidien de la salle de sport'],
+      tags:['C#','ASP.NET','SQL'], color:'#E0602F' },
+    { id:'roscode', org:'Roscode Tech', role:'Développeur Flutter · en équipe', type:'Équipe', when:'avr. – juil. 2025', s:2025.25, e:2025.58,
+      line:'J’ai développé des fonctionnalités pour LiftT, une application de suivi sportif, dans une équipe agile.',
+      pts:['Journal d’entraînement, suivi des progrès sur calendrier, recommandations par IA','Tests, débogage et déploiement avec l’équipe','Recommandé par le fondateur comme « un contributeur précieux »'],
+      tags:['Flutter','Dart','Firebase'], color:'#0F766E' },
+    { id:'fyp', org:'Richfield · projet de fin d’études', role:'Chef d’une équipe de 4', type:'Équipe', when:'2024', s:2024.4, e:2024.85,
+      line:'Nous avons démarché une entreprise et lui avons créé, en équipe, une application de service de réparation.',
+      pts:['J’ai dirigé une équipe de quatre développeurs','Créée pour une vraie entreprise, comme projet de fin d’études de notre diplôme'],
+      tags:['Chef d’équipe','Projet client'], color:'#0E9F6E' },
+    { id:'darjyo', org:'Darjyo · virtXpro', role:'Programme de stage AgriTech', type:'Formation', when:'oct. – nov. 2024', s:2024.75, e:2024.92,
+      line:'J’ai créé une application Flutter de surveillance agricole connectée (IoT) dans un programme AgriTech basé sur l’IA.',
+      pts:['Irrigation à distance et gestion de l’eau','Certificat de réussite'],
+      tags:['Flutter','IoT'], color:'#12A77A' },
+    { id:'bsc', org:'Richfield', role:'Diplôme en informatique (2022–2024), puis licence en technologies de l’information (2025)', type:'Formation', when:'2022 – 2025', s:2022.0, e:2025.9,
+      line:'Un diplôme en technologies de l’information en trois ans, puis une année de plus pour ma licence en technologies de l’information.',
+      pts:['Diplôme en technologies de l’information, 2022–2024','Licence en technologies de l’information, 2025','2e place au hackathon national annuel du Richfield Institute of Technology 2024, avec une application de médecin IA'], tags:['Diplôme','Licence'], color:'#6E6E73' },
+  ];
+  window.TYPES = { 'Fondateur':'#B5532A', Client:'#185FA5', 'Équipe':'#0F766E', 'Formation':'#6E6E73' };
+})();

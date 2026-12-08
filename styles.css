@@ -424,6 +424,7 @@ h2.big em, h2 em, h3 em { font-style:normal; color:inherit; }
 #services .tile { grid-column:auto !important; grid-row:auto !important; }
 #services .t-ai { grid-template-columns:1fr }
 #services .tile { min-height:0; padding:24px 22px 0; }
+#services .t-ai { padding-bottom:22px; }
 #services .peek { right:16px; top:18px; }
 #services .t-systems .vis .lap, #services .t-web .vis .lap { width:100%; margin-bottom:-2%; }
 #services .t-mobile .vis .phone { width:64%; margin-bottom:-20%; }
@@ -587,6 +588,11 @@ html { scroll-behavior:smooth; scroll-padding-top:72px; }
 .topnav .links a:hover, .topnav .links a.on { color:var(--ink); }
 .topnav .cta { padding:9px 16px; border-radius:8px; background:var(--ink); color:#fff; font-weight:600; font-size:14px; }
 .topnav .cta:hover { background:var(--cobalt); }
+.topnav .end { display:flex; align-items:center; gap:10px; }
+.topnav .lang { display:flex; padding:3px; gap:2px; border-radius:8px; box-shadow:inset 0 0 0 1px var(--line); }
+.topnav .lang a { padding:5px 8px; border-radius:6px; font-size:12px; font-weight:600; letter-spacing:.02em; color:var(--muted); }
+.topnav .lang a:hover { color:var(--ink); }
+.topnav .lang a[aria-current] { background:#fff; color:var(--ink); box-shadow:0 1px 2px rgba(0,0,0,.08); }
 .hero { padding-top:64px; }
 .site-foot { padding:28px clamp(20px,3.5vw,48px) 40px; max-width:1280px; margin:0 auto; display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; font-size:13px; color:var(--muted); border-top:1px solid var(--line); }
 .site-foot a { color:var(--ink); font-weight:600; }
