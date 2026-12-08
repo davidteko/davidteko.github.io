@@ -3,8 +3,8 @@
   const A = 'assets/icons/';
 
   const ICON = {
-    monaco: `<span class="cico" style="background:#000;color:#D9B76E;font:600 17px 'IBM Plex Sans',system-ui,sans-serif">ML</span>`,
-    'monaco-shop': `<span class="cico" style="background:#0B0B0B;color:#D9B76E"><i style="display:block;width:22px;height:22px;background:currentColor;-webkit-mask:url(${A}ui/storefront.svg) center/contain no-repeat;mask:url(${A}ui/storefront.svg) center/contain no-repeat"></i></span>`,
+    monaco: `<span class="cico" style="background:linear-gradient(180deg,#1E1E1E,#000);color:#D9B76E;font:italic 400 22px 'Instrument Serif',Georgia,serif">ML</span>`,
+    'monaco-shop': `<span class="cico" style="background:linear-gradient(180deg,#2A2A2A,#0B0B0B);color:#D9B76E"><i style="display:block;width:22px;height:22px;background:currentColor;-webkit-mask:url(${A}ui/storefront.svg) center/contain no-repeat;mask:url(${A}ui/storefront.svg) center/contain no-repeat"></i></span>`,
   };
 
   window.WORK = [

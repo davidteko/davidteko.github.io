@@ -63,7 +63,7 @@ Device.mount(SEC);
   const SEC = document.getElementById('work');
   const $id = i => SEC.querySelector('#' + i);
 
-    const BG = { monaco:'#EFE6D6', 'monaco-shop':'#F3E4E4' };
+    const BG = { monaco:'linear-gradient(160deg,#F4EBDD,#E6D6BA)', 'monaco-shop':'linear-gradient(160deg,#F7E9E9,#EBD3D3)' };
     const tabs = $id('tabs'), stage = $id('stage');
     tabs.innerHTML = WORK.map(w => `<button class="tab" data-id="${w.id}"><div class="top">${w.icon}<div><div class="cl">${w.client}</div><div class="ti">${w.title}</div></div></div>
       <div class="body"><div><p>${w.problem}</p><span class="more" data-case="${w.id}">Read the case study <svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-1px"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div></div><div class="bar"><i></i></div></button>`).join('');
@@ -90,11 +90,11 @@ Device.mount(SEC);
     const ai = () => `<div class="aiproof"><div class="n">2<small>nd</small></div><div><b>Richfield Institute of Technology Annual National Hackathon, 2024</b><p>Second place with an AI doctor app. People describe their symptoms and it suggests home remedies.</p></div></div>`;
     const more = s => `<div class="more"><h4>What I build</h4><ul class="ul">${s.what.map(w => `<li>${w}</li>`).join('')}</ul></div>`;
     $id('bento').innerHTML = SERVICES.map(s => s.id === 'ai'
-      ? `<article class="tile t-ai" style="background:${s.tint}"><div><h3>${s.name}</h3><div class="k">${s.short}</div>
+      ? `<article class="tile t-ai" style="background:${s.tint}"><div><div class="k" style="color:${s.accent}">0${SERVICES.indexOf(s) + 1} · ${s.short}</div><h3>${s.name}</h3>
           <div class="s">AI inside your product, with you approving what it changes.</div>
           <div class="meta"><span class="proof">${s.proof.label}</span>${s.stack.map(t => `<span class="chip">${t}</span>`).join('')}</div>${more(s)}</div>${ai()}</article>`
       : `<article class="tile t-${s.id}" style="background:${s.tint}"><button class="peek" aria-label="What I build: ${s.name}">+</button>
-          <h3>${s.name}</h3><div class="k">${s.short}</div><div class="s">${s.proof.text}</div>
+          <div class="k" style="color:${s.accent}">0${SERVICES.indexOf(s) + 1} · ${s.short}</div><h3>${s.name}</h3><div class="s">${s.proof.text}</div>
           <div class="meta"><span class="proof">${s.proof.label}</span><a href="${s.proof.link}" style="font-size:14px;font-weight:600;color:var(--cobalt)">See it <svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-1px"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></div>
           <div class="vis">${frame(s)}</div>${more(s)}</article>`).join('');
     SEC.querySelectorAll('.peek').forEach(p => p.onclick = () => p.closest('.tile').classList.toggle('open'));

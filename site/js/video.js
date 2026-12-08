@@ -14,6 +14,7 @@
   ];
   const css = `
   .wt { position:fixed; inset:0; z-index:80; background:#0E0D0C; color:#fff; display:grid; grid-template-columns:minmax(0,1fr) minmax(300px,420px); align-items:center; gap:clamp(24px,5vw,80px); padding:clamp(20px,4vw,64px) clamp(20px,6vw,110px); opacity:0; pointer-events:none; transition:opacity .35s; overflow:auto; }
+  .wt::before { content:""; position:absolute; inset:0; background:radial-gradient(50% 60% at 30% 50%, rgba(181,83,42,.35), transparent 70%); pointer-events:none; }
   .wt.open { opacity:1; pointer-events:auto; }
   .wt .ph { position:relative; justify-self:end; height:min(84vh,860px); aspect-ratio:414/915; transform:translateY(24px) scale(.97); transition:transform .6s cubic-bezier(.2,.8,.2,1); }
   .wt.open .ph { transform:none; }
@@ -22,7 +23,7 @@
   .wt.playing .ph .big { opacity:0; transform:scale(.8); }
   .wt .pn { position:relative; }
   .wt .pid b { color:#fff; } .wt .pid span { color:#A1A1A6; }
-  .wt h3 { font-family:"IBM Plex Sans",system-ui,sans-serif; font-weight:600; font-size:clamp(26px,2.4vw,34px); line-height:1.1; letter-spacing:-.02em; margin:26px 0 8px; }
+  .wt h3 { font-family:"Instrument Serif",serif; font-weight:400; font-size:clamp(34px,3.4vw,50px); line-height:1; letter-spacing:-.03em; margin:26px 0 8px; }
   .wt .sub { color:#A1A1A6; font-size:14px; }
   .wt ol { list-style:none; margin:26px 0 22px; display:flex; flex-direction:column; gap:4px; }
   .wt li button { all:unset; box-sizing:border-box; cursor:pointer; width:100%; display:grid; grid-template-columns:44px 1fr; gap:4px 12px; padding:12px 14px; border-radius:16px; position:relative; overflow:hidden; transition:background .2s; }
