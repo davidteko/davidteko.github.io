@@ -392,13 +392,13 @@ h2.big em, h2 em, h3 em { font-style:normal; color:inherit; }
 #services .t-mobile .vis .phone { width:78%; margin-bottom:-28%; }
 #services .more { position:absolute; inset:auto 14px 14px 14px; background:rgba(255,255,255,.9); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); border-radius:22px; padding:18px 20px; transform:translateY(calc(100% + 20px)); transition:transform .5s cubic-bezier(.2,.8,.2,1); z-index:3; }
 #services .tile:hover .more, #services .tile:focus-within .more, #services .tile.open .more { transform:none; }
-#services .more h4 { font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin-bottom:10px; }
+#services .more h4 { font-size:14px; font-weight:600; color:var(--ink); margin-bottom:12px; }
 #services .more .ul li { font-size:14px; }
 #services .peek { all:unset; cursor:pointer; position:absolute; right:22px; top:24px; width:40px; height:40px; border-radius:50%; background:#fff; display:grid; place-items:center; font-size:20px; box-shadow:0 2px 8px rgba(0,0,0,.08); z-index:4; border-radius:8px; transition:transform .3s; }
 #services .tile.open .peek { transform:rotate(45deg); }
 #services .peek:focus-visible { outline:2px solid var(--cobalt); }
 #services .t-ai { display:grid; grid-template-columns:1fr 1.1fr; gap:32px; align-items:center; }
-#services .t-ai .more { position:static; transform:none; background:#fff; }
+#services .t-ai .more { position:static; transform:none; background:#fff; margin-top:24px; }
 #services .aiproof { background:#fff; border-radius:20px; padding:clamp(22px,3vw,34px); display:flex; gap:22px; align-items:flex-start; }
 #services .aiproof .n { font-family:"Inter Tight",system-ui,sans-serif; font-weight:600; font-size:52px; line-height:.9; letter-spacing:-.03em; color:var(--cobalt); flex:none; }
 #services .aiproof .n small { font-size:.4em; }
