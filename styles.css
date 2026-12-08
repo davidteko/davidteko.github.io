@@ -305,7 +305,11 @@ h2.big em, h2 em, h3 em { font-style:normal; color:inherit; }
 #apps .toast.on { transform:none; opacity:1; }
 #apps .toast .ti { width:30px; height:30px; border-radius:8px; background:#1A1715 url(assets/icons/brand/stocktrip-icon.svg) center/cover; flex:none; }
 #apps .toast b { display:block; font-size:11px; }
-#apps .toast span { font-size:11px; color:#3A3A3C; line-height:1.3; display:block; }
+#apps .toast span { font-size:11px; color:#3A3A3C; line-height:1.3; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+@media (max-width:600px) {#apps .toast { padding:6px 8px; gap:6px; border-radius:10px; }
+#apps .toast .ti { width:18px; height:18px; border-radius:5px; }
+#apps .toast b { font-size:9px; }
+#apps .toast span { font-size:8px; -webkit-line-clamp:2; }}
 #apps .tap { position:absolute; width:44px; height:44px; border-radius:50%; background:rgba(181,83,42,.25); left:50%; top:62%; transform:translate(-50%,-50%) scale(0); z-index:3; }
 #apps .tap.go { animation:tap_apps .7s ease-out; }
 @keyframes tap_apps { 0% { transform:translate(-50%,-50%) scale(.3); opacity:1 } 100% { transform:translate(-50%,-50%) scale(1.6); opacity:0 } }
@@ -366,6 +370,7 @@ h2.big em, h2 em, h3 em { font-style:normal; color:inherit; }
 #services .tile .k { font-size:14px; font-weight:500; color:var(--muted); margin:-4px 0 12px; }
 #services .tile h3 { font-family:"IBM Plex Sans",system-ui,sans-serif; font-weight:600; font-size:clamp(24px,2.2vw,32px); line-height:1.1; letter-spacing:-.02em; margin:0 0 12px; max-width:520px; }
 #services .tile .s { font-size:15px; color:#3A3A3C; max-width:440px; line-height:1.5; }
+#services .peek ~ h3 { padding-right:52px; }
 #services .tile .meta { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; align-items:center; }
 #services .tile .vis { margin-top:auto; padding-top:28px; display:flex; justify-content:center; }
 #services .t-systems .vis .lap, #services .t-web .vis .lap { width:84%; margin-bottom:-6%; }
@@ -403,6 +408,10 @@ h2.big em, h2 em, h3 em { font-style:normal; color:inherit; }
 @media (max-width:960px) {#services .bento { grid-template-columns:1fr }
 #services .tile { grid-column:auto !important; grid-row:auto !important; }
 #services .t-ai { grid-template-columns:1fr }
+#services .tile { min-height:0; padding:24px 22px 0; }
+#services .peek { right:16px; top:18px; }
+#services .t-systems .vis .lap, #services .t-web .vis .lap { width:100%; margin-bottom:-2%; }
+#services .t-mobile .vis .phone { width:64%; margin-bottom:-20%; }
 #services .line { grid-template-columns:1fr 1fr; }
 #services .line::before, #services .line .fill { display:none }}
 /* ===== skills (skills/k1-wired.html) ===== */
