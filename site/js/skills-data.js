@@ -6,7 +6,7 @@
     pos:   { name:'Monaco Luxe POS', kind:'Client · 2025–26', color:'#B08D3E', link:'#work' },
     shop:  { name:'monacoluxe.co.za', kind:'Client · live store · 2026', color:'#C2185B', link:'https://monacoluxe.co.za' },
     trip:  { name:'StockTrip', kind:'My own app · 2026', color:'#B5532A', link:'#apps' },
-    team:  { name:'Roscode Tech', kind:'Team role · Flutter · 2025', color:'#4B3BD6', link:'#experience' },
+    team:  { name:'Roscode Tech', kind:'Team role · Flutter · 2025', color:'#0F766E', link:'#experience' },
   };
   // g: group, s: short symbol (for K2), u: projects used in, n: one line of real evidence
   window.SKILLS = [
@@ -28,8 +28,8 @@
     { k:'Firebase', g:'Mobile', s:'Fb', u:['team'], n:'Backend for the team’s Flutter app', icon:B + 'firebase.svg' },
     { k:'Automated testing', g:'Quality', s:'Te', u:['trip'], n:'225 tests, incl. money-rule parity checks' },
     { k:'Security hardening', g:'Quality', s:'Se', u:['shop'], n:'Security headers, RLS audit, timing-safe checks' },
-    { k:'AI APIs', g:'Quality', s:'Ai', u:[], n:'OpenAI and Gemini — AI doctor app, 2nd place at the Richfield national hackathon 2024', icon:B + 'openai.svg' },
+    { k:'AI APIs', g:'Quality', s:'Ai', u:[], n:'OpenAI and Gemini: AI doctor app, 2nd place at the Richfield national hackathon 2024', icon:B + 'openai.svg' },
   ];
   window.ALSO = ['Python', 'MySQL', 'Node.js', 'Git', 'Agile teams'];
-  window.GROUPS = { Backend:'#185FA5', Data:'#0E9F6E', Web:'#C2185B', Mobile:'#B5532A', Quality:'#5B4BD6' };
+  window.GROUPS = { Backend:'#185FA5', Data:'#0E9F6E', Web:'#C2185B', Mobile:'#B5532A', Quality:'#3A3A3C' };
 })();

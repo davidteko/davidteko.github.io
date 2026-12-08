@@ -3,7 +3,7 @@
 (function () {
   window.EXP = [
     { id:'tekodium', org:'Tekodium', role:'Founder', type:'Founder', when:'Oct – Dec 2026', s:2026.75, e:2026.95, now:true,
-      line:'Built StockTrip end to end — an app that shows owners every purchase on a buying trip as it happens.',
+      line:'Built StockTrip end to end: an app that shows owners every purchase on a buying trip as it happens.',
       pts:['Used by Monaco Luxe on a real buying trip to Türkiye','Offline-first, 225 automated tests','Android first; iOS after Android proves it'],
       tags:['React Native','Supabase','PowerSync'], color:'#B5532A', link:'#apps' },
     { id:'shop', org:'Monaco Luxe', role:'Contract developer · online store', type:'Client', when:'Oct – Dec 2026', s:2026.75, e:2026.95,
@@ -25,7 +25,7 @@
     { id:'roscode', org:'Roscode Tech', role:'Flutter developer · team', type:'Team', when:'Apr – Jul 2025', s:2025.25, e:2025.58,
       line:'Built features for LiftT, a gym-progress app, in an Agile team.',
       pts:['Workout logging, calendar progress tracking, AI recommendations','Tested, debugged and deployed with the team','Recommended by the founder as “an invaluable contributor”'],
-      tags:['Flutter','Dart','Firebase'], color:'#4B3BD6' },
+      tags:['Flutter','Dart','Firebase'], color:'#0F766E' },
     { id:'fyp', org:'Richfield · final-year project', role:'Team lead of 4', type:'Team', when:'2024', s:2024.4, e:2024.85,
       line:'We approached a company and built them a repair-service application as a team.',
       pts:['Led a team of four developers','Built for a real company, as our diploma final-year project'],
@@ -36,7 +36,7 @@
       tags:['Flutter','IoT'], color:'#12A77A' },
     { id:'bsc', org:'Richfield', role:'Diploma in IT (2022–2024), then BSc Information Technology (2025)', type:'Learning', when:'2022 – 2025', s:2022.0, e:2025.9,
       line:'A three-year Diploma in Information Technology, then one more year for my Bachelor’s in Information Technology.',
-      pts:['Diploma in Information Technology, 2022–2024','BSc Information Technology, 2025','2nd place, Richfield Institute of Technology Annual National Hackathon 2024 — an AI doctor app'], tags:['Diploma','Degree'], color:'#6E6E73' },
+      pts:['Diploma in Information Technology, 2022–2024','BSc Information Technology, 2025','2nd place, Richfield Institute of Technology Annual National Hackathon 2024, with an AI doctor app'], tags:['Diploma','Degree'], color:'#6E6E73' },
   ];
-  window.TYPES = { Founder:'#B5532A', Client:'#185FA5', Team:'#4B3BD6', Learning:'#6E6E73' };
+  window.TYPES = { Founder:'#B5532A', Client:'#185FA5', Team:'#0F766E', Learning:'#6E6E73' };
 })();
