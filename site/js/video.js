@@ -23,7 +23,7 @@
   .wt.playing .ph .big { opacity:0; transform:scale(.8); }
   .wt .pn { position:relative; }
   .wt .pid b { color:#fff; } .wt .pid span { color:#A1A1A6; }
-  .wt h3 { font-family:"Instrument Serif",serif; font-weight:400; font-size:clamp(34px,3.4vw,50px); line-height:1; letter-spacing:-.03em; margin:26px 0 8px; }
+  .wt h3 { font-family:"Inter Tight",system-ui,sans-serif; font-weight:600; font-size:clamp(26px,2.4vw,34px); line-height:1.1; letter-spacing:-.02em; margin:26px 0 8px; }
   .wt .sub { color:#A1A1A6; font-size:14px; }
   .wt ol { list-style:none; margin:26px 0 22px; display:flex; flex-direction:column; gap:4px; }
   .wt li button { all:unset; box-sizing:border-box; cursor:pointer; width:100%; display:grid; grid-template-columns:44px 1fr; gap:4px 12px; padding:12px 14px; border-radius:16px; position:relative; overflow:hidden; transition:background .2s; }

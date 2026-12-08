@@ -19,7 +19,7 @@
     linkedin: `<span class="ico" style="background:linear-gradient(180deg,#1C86E8,#0A66C2);color:#fff">${br('linkedin')}</span>`,
   };
   const CLIENT = {
-    monaco:  { n:'Monaco Luxe', s:'Multi-store POS and inventory · 2025–26', ico:`<span class="ico" style="background:linear-gradient(180deg,#1E1E1E,#000);color:#D9B76E;font:italic 400 30px 'Instrument Serif',Georgia,serif;letter-spacing:-.02em">ML</span>` },
+    monaco:  { n:'Monaco Luxe', s:'Multi-store POS and inventory · 2025–26', ico:`<span class="ico" style="background:linear-gradient(180deg,#1E1E1E,#000);color:#D9B76E;font:700 22px 'Inter Tight',system-ui,sans-serif;letter-spacing:-.02em">ML</span>` },
     shop:    { n:'Monaco Luxe online store', s:'Live online store · card payments, couriers, admin · 2026', ico:`<span class="ico" style="background:linear-gradient(180deg,#2A2A2A,#0B0B0B);color:#D9B76E">${ui('storefront')}</span>` },
   };
   const mini = ['background:#000', 'background:#0B0B0B', 'background:linear-gradient(180deg,#D06A3C,#A8481F)'];
